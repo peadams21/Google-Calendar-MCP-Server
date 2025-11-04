@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides comprehensive Google Calendar integration capabilities. This server allows AI assistants and applications to interact with Google Calendar through a standardized protocol.
 
+<a href="https://glama.ai/mcp/servers/@peadams21/Google-Calendar-MCP-Server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@peadams21/Google-Calendar-MCP-Server/badge" alt="Google Calendar Server MCP server" />
+</a>
+
 ## Features
 
 - **List Events**: Retrieve events from Google Calendar with filtering options
